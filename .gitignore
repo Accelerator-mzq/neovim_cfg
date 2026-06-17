@@ -1,0 +1,10 @@
+# Spell files
+spell/
+
+# Undo files
+undo/
+
+# Swap files
+*.swp
+*.swo
+*~
